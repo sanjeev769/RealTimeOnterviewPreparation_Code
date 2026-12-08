@@ -1,0 +1,34 @@
+﻿using RealTimeOnterviewPreparation_Code.OOPS;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClosedForModification;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.LiskovoSubstitutionPrinciple;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.DependencyInversion;
+using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
+namespace RealTimeOnterviewPreparation_Code
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            ContractualEmployee contractualEmployee = new ContractualEmployee();
+            Console.WriteLine($"Contractual Employee Salary is {contractualEmployee.CaclulateSalary()} and Bonus is {contractualEmployee.CaclulateBonus()}");
+            PermanentEmployee permanentEmployee = new PermanentEmployee();
+            Console.WriteLine($"Permanent Employee Salary is {permanentEmployee.CaclulateSalary()} and Bonus is {permanentEmployee.CaclulateBonus()}");
+            int amount = 5000;
+            ISavingAccount savingAccount = (new SavingAccount());
+            ICurrentAccount currentAccountAccount = (new CurrentAccount());
+            Console.WriteLine($"The actual saving amount after interest rate is {savingAccount.CalculateInterest(5000)}");
+            Console.WriteLine($"The actual current amount after interest rate is {currentAccountAccount.CalculateInterest(5000)}");
+            string name = "Sanjeev";
+            name=name.AddName("Verma");
+            ILogger logger = new FileLogger();
+            DataAccessLayer dLayer = new DataAccessLayer(logger);
+            dLayer.AddCustomer("Log it as Customer DB has some problem");
+            PaymentContext paymentContext = new PaymentContext(new CreditCard());
+            paymentContext.MakePayment();
+
+            Console.WriteLine(name);
+            Console.WriteLine("Hello, World!");
+            Console.ReadLine();
+        }
+    }
+}
