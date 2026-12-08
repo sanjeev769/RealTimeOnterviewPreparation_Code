@@ -3,6 +3,7 @@ using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClos
 using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.LiskovoSubstitutionPrinciple;
 using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.DependencyInversion;
 using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
+
 namespace RealTimeOnterviewPreparation_Code
 {
     internal class Program
@@ -25,7 +26,11 @@ namespace RealTimeOnterviewPreparation_Code
             dLayer.AddCustomer("Log it as Customer DB has some problem");
             PaymentContext paymentContext = new PaymentContext(new CreditCard());
             paymentContext.MakePayment();
-
+            string name1 = "sanjeev";
+            int val1;
+            ReferenceVsOut test = new ReferenceVsOut();
+            test.DemonstrateRefVsOut(ref name1, out val1);
+            Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");
             Console.ReadLine();
