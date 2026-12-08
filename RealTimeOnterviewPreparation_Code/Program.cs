@@ -19,7 +19,7 @@ namespace RealTimeOnterviewPreparation_Code
             Console.WriteLine($"The actual saving amount after interest rate is {savingAccount.CalculateInterest(5000)}");
             Console.WriteLine($"The actual current amount after interest rate is {currentAccountAccount.CalculateInterest(5000)}");
             string name = "Sanjeev";
-            name=name.AddName("Verma");
+            name=name.AddName("Verma ");
             ILogger logger = new FileLogger();
             DataAccessLayer dLayer = new DataAccessLayer(logger);
             dLayer.AddCustomer("Log it as Customer DB has some problem");
