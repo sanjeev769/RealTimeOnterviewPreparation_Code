@@ -3,12 +3,15 @@ using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClos
 using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.LiskovoSubstitutionPrinciple;
 using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.DependencyInversion;
 using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
+using RealTimeOnterviewPreparation_Code.OOPS.Async;
+using System.Threading;
+using System.Threading.Tasks;
 
 namespace RealTimeOnterviewPreparation_Code
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static async Task Main(string[] args)
         {
             ContractualEmployee contractualEmployee = new ContractualEmployee();
             Console.WriteLine($"Contractual Employee Salary is {contractualEmployee.CaclulateSalary()} and Bonus is {contractualEmployee.CaclulateBonus()}");
@@ -30,6 +33,9 @@ namespace RealTimeOnterviewPreparation_Code
             int val1;
             ReferenceVsOut test = new ReferenceVsOut();
             test.DemonstrateRefVsOut(ref name1, out val1);
+            string asyncMessage = "Async Test";
+            AsyncProgrammingDemo asyncDemo = new AsyncProgrammingDemo();
+            await asyncDemo.DemostartAsyncWait(asyncMessage);
             Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");

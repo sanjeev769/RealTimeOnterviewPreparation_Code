@@ -1,0 +1,1 @@
+﻿C# does not allow ref, out, or in parameters on an async method.
