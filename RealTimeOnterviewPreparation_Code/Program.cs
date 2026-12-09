@@ -8,6 +8,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using RealTimeOnterviewPreparation_Code.DotNetExamples;
 using RealTimeOnterviewPreparation_Code.OOPS.ModifierExample;
+using RealTimeOnterviewPreparation_Code.OOPS.PartialClassDemo;
 
 namespace RealTimeOnterviewPreparation_Code
 {
@@ -44,6 +45,10 @@ namespace RealTimeOnterviewPreparation_Code
             //example.ThrowExample();
             ProtectedDemoChild proDemoChild = new ProtectedDemoChild();
             proDemoChild.ShowMessage();
+            RealTimeOnterviewPreparation_Code.OOPS.PartialClassDemo.Employee parEmployee = new OOPS.PartialClassDemo.Employee();
+            parEmployee.EmployeePart1Message();
+            parEmployee.EmployeePart2Message();
+
             Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");
