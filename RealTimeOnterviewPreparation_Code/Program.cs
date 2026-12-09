@@ -6,11 +6,13 @@ using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
 using RealTimeOnterviewPreparation_Code.OOPS.Async;
 using System.Threading;
 using System.Threading.Tasks;
+using RealTimeOnterviewPreparation_Code.DotNetExamples;
 
 namespace RealTimeOnterviewPreparation_Code
 {
     internal class Program
     {
+        
         static async Task Main(string[] args)
         {
             ContractualEmployee contractualEmployee = new ContractualEmployee();
@@ -36,6 +38,8 @@ namespace RealTimeOnterviewPreparation_Code
             string asyncMessage = "Async Test";
             AsyncProgrammingDemo asyncDemo = new AsyncProgrammingDemo();
             await asyncDemo.DemostartAsyncWait(asyncMessage);
+            ThrowVsThrowExExample example = new ThrowVsThrowExExample();
+            example.ThrowExample();
             Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");
