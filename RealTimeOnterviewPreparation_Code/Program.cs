@@ -7,6 +7,7 @@ using RealTimeOnterviewPreparation_Code.OOPS.Async;
 using System.Threading;
 using System.Threading.Tasks;
 using RealTimeOnterviewPreparation_Code.DotNetExamples;
+using RealTimeOnterviewPreparation_Code.OOPS.ModifierExample;
 
 namespace RealTimeOnterviewPreparation_Code
 {
@@ -39,7 +40,10 @@ namespace RealTimeOnterviewPreparation_Code
             AsyncProgrammingDemo asyncDemo = new AsyncProgrammingDemo();
             await asyncDemo.DemostartAsyncWait(asyncMessage);
             ThrowVsThrowExExample example = new ThrowVsThrowExExample();
-            example.ThrowExample();
+            //example.ThrowExExample();
+            //example.ThrowExample();
+            ProtectedDemoChild proDemoChild = new ProtectedDemoChild();
+            proDemoChild.ShowMessage();
             Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");

@@ -17,7 +17,7 @@ namespace RealTimeOnterviewPreparation_Code.DotNetExamples
                 int z = x/y;
             }
             catch {
-                throw;
+                throw; //Original stack trace is preserved
             }
             
         }
@@ -32,7 +32,7 @@ namespace RealTimeOnterviewPreparation_Code.DotNetExamples
             }
             catch (Exception ex)
             {
-                throw ex;
+                throw ex; //The stack trace is reset at the rethrow point, potentially losing the original throw location from the current stack trace.
             }
 
         }
