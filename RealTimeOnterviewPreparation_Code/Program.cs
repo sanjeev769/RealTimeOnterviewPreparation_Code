@@ -22,8 +22,8 @@ namespace RealTimeOnterviewPreparation_Code
             PermanentEmployee permanentEmployee = new PermanentEmployee();
             Console.WriteLine($"Permanent Employee Salary is {permanentEmployee.CaclulateSalary()} and Bonus is {permanentEmployee.CaclulateBonus()}");
             int amount = 5000;
-            ISavingAccount savingAccount = (new SavingAccount());
-            ICurrentAccount currentAccountAccount = (new CurrentAccount());
+            IAccount savingAccount = (new SavingAccount());
+            IAccount currentAccountAccount = (new CurrentAccount());
             Console.WriteLine($"The actual saving amount after interest rate is {savingAccount.CalculateInterest(5000)}");
             Console.WriteLine($"The actual current amount after interest rate is {currentAccountAccount.CalculateInterest(5000)}");
             string name = "Sanjeev";

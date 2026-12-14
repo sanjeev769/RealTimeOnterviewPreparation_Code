@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClosedForModification
 {
-    internal class CurrentAccount : ICurrentAccount
+    internal class CurrentAccount : IAccount
     {
         public double CalculateInterest(int amount)
         {
