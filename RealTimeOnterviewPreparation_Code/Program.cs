@@ -1,14 +1,17 @@
-﻿using RealTimeOnterviewPreparation_Code.OOPS;
-using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClosedForModification;
-using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.LiskovoSubstitutionPrinciple;
-using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.DependencyInversion;
-using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
-using RealTimeOnterviewPreparation_Code.OOPS.Async;
-using System.Threading;
-using System.Threading.Tasks;
+﻿using RealTimeOnterviewPreparation_Code.DesignPatten.StrategyPattern;
 using RealTimeOnterviewPreparation_Code.DotNetExamples;
+using RealTimeOnterviewPreparation_Code.OOPS;
+using RealTimeOnterviewPreparation_Code.OOPS.Async;
+using RealTimeOnterviewPreparation_Code.OOPS.Generics;
 using RealTimeOnterviewPreparation_Code.OOPS.ModifierExample;
 using RealTimeOnterviewPreparation_Code.OOPS.PartialClassDemo;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.DependencyInversion;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.LiskovoSubstitutionPrinciple;
+using RealTimeOnterviewPreparation_Code.OOPS.SOLIDPRINCIPLE.OpenForExtensionClosedForModification;
+using System.Collections;
+using System.Threading;
+using System.Threading.Tasks;
+
 
 namespace RealTimeOnterviewPreparation_Code
 {
@@ -48,7 +51,14 @@ namespace RealTimeOnterviewPreparation_Code
             RealTimeOnterviewPreparation_Code.OOPS.PartialClassDemo.Employee parEmployee = new OOPS.PartialClassDemo.Employee();
             parEmployee.EmployeePart1Message();
             parEmployee.EmployeePart2Message();
+            HashTableDemo hashDemo = new HashTableDemo();
+            Hashtable h1Data = new Hashtable();
+            h1Data= hashDemo.GetDetails();
 
+            DictionaryDemo dicDemo = new DictionaryDemo();
+            dicDemo.GetDisctionaryData();
+            dicDemo.RemoveData("Name");
+            dicDemo.EditData("Name");
             Console.WriteLine($"The reference variable is {name1} and out variable is {val1}");
             Console.WriteLine(name);
             Console.WriteLine("Hello, World!");

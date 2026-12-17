@@ -13,4 +13,8 @@
     <None Remove="OOPS\SOLIDPRINCIPLE\NewFolder2\**" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="OOPS\NewFolder\" />
+  </ItemGroup>
+
 </Project>
